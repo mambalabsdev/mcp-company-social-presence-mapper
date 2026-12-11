@@ -23,7 +23,7 @@ An MCP server that exposes the Mamba Labs Company Social Presence Mapper as a si
 
 This server gives an AI client one tool:
 
-- `map_company_social_presence`: map a company domain to its official LinkedIn, X, Instagram, Facebook, and YouTube URLs plus follower counts. Profiles are discovered from the company's own homepage links, a web search fallback, and pattern guessing, then validated against the company. Follower counts are extracted where public.
+- `map_company_social_presence`: map a company domain to its official LinkedIn, X, Instagram, Facebook, and YouTube URLs plus follower counts. Profiles are discovered from the company's own homepage links, a web search fallback, and pattern guessing, then validated against the company. Follower counts are extracted where public, with `total_followers` and `largest_platform` summed across platforms.
 
 All of the work runs on Apify. This package is a thin client that routes the tool call to the actor and hands back the result.
 
