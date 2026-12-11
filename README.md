@@ -6,6 +6,8 @@
 
 An MCP server that exposes the Mamba Labs Company Social Presence Mapper as a single tool. Install one package and give your MCP client a way to turn a company domain into its official social media URLs and follower counts, wrapping the Mamba Labs actor on Apify and returning Clay-ready flat JSON.
 
+![Company Social Presence Mapper output sample](docs/screenshots/company-social-presence-mapper.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
